@@ -24,7 +24,7 @@ Recognize Japanese voice commands on an ESP32-S3 with Arduino. Register kana rea
 
 With power off, connect an Atomic EchoBase to an AtomS3 Lite. Install these two additional libraries, then upload **OfflineRobot**.
 
-[KoyoriNano 2.0.0](https://github.com/yossy79/Koyori-TTS-Nano) + [M5Atomic-EchoBase 1.0.2](https://github.com/m5stack/M5Atomic-EchoBase)
+[Koyori-TTS Nano (latest release recommended)](https://github.com/yossy79/Koyori-TTS-Nano/releases/latest) + [M5Atomic-EchoBase 1.0.2](https://github.com/m5stack/M5Atomic-EchoBase)
 
 When the LED turns green, say **名前は？** (What's your name?). Wait for **こよりです！** (I'm Koyori!). Try **じゃんけんしよう** to start a game. After the prompt, say **私はチョキ** (scissors), then **もう一回** to play again. Say **おやすみ** to sleep and **おきて** to wake up.
 

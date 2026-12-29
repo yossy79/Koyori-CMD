@@ -26,7 +26,7 @@ ESP32-S3で日本語の音声コマンドを認識するArduinoライブラリ�
 
 電源を切ってAtomic EchoBaseを取り付け、次の2つのライブラリを追加してから **OfflineRobot** を書き込みます。
 
-[KoyoriNano 2.0.0](https://github.com/yossy79/Koyori-TTS-Nano) + [M5Atomic-EchoBase 1.0.2](https://github.com/m5stack/M5Atomic-EchoBase)
+[Koyori-TTS Nano（最新版推奨）](https://github.com/yossy79/Koyori-TTS-Nano/releases/latest) + [M5Atomic-EchoBase 1.0.2](https://github.com/m5stack/M5Atomic-EchoBase)
 
 緑のLEDが点灯したら「名前は？」と話しかけてみてください。「こよりです！」と返事をします。次は「じゃんけんしよう」と言って、掛け声のあとに「私はチョキ」。続けて「もう一回」と言うと再戦できます。「おやすみ」でスリープ、「おきて」で復帰します。
 
