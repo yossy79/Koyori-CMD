@@ -1,0 +1,7 @@
+.pio/
+build/
+lib/
+.vscode/
+*.exe
+*.zip
+__pycache__/

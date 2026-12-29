@@ -1,0 +1,27 @@
+{
+  "name": "Koyori-CMD",
+  "version": "0.1.0",
+  "description": "Local Japanese voice commands on ESP32-S3",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "headers": [
+    "KoyoriCMD.h"
+  ],
+  "build": {
+    "flags": [
+      "-ffp-contract=off"
+    ]
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/yossy79/Koyori-CMD",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yossy79/Koyori-CMD.git"
+  },
+  "keywords": [
+    "speech recognition",
+    "japanese",
+    "esp32-s3",
+    "offline"
+  ]
+}
